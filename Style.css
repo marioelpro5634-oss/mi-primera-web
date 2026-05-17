@@ -1,0 +1,13 @@
+body {
+    background-color: #c0c0c0;
+}
+h1 {
+    color: rgb(0, 4, 255);
+    font-family: sans-serif;
+}
+img {
+    width: 500px;  /* Define el ancho fijo */
+    height: auto;   /* La altura se ajusta sola para no deformar la foto */
+    border-radius: 10px; /* Bordes redondeados */
+    border: 2px solid black; /* Un pequeño marco */
+}
